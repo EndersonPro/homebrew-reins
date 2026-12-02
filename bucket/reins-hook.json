@@ -1,12 +1,12 @@
 {
-    "version": "0.13.1",
+    "version": "0.13.2",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/EndersonPro/homebrew-reins/releases/download/v0.13.1/reins-hook_Windows_x86_64.zip",
+            "url": "https://github.com/EndersonPro/homebrew-reins/releases/download/v0.13.2/reins-hook_Windows_x86_64.zip",
             "bin": [
                 "reins-hook.exe"
             ],
-            "hash": "09082830029aebd7ec9aab813e3d0b450d5df194404ee22535ba449ca1f57a51"
+            "hash": "160a70ebcde31b924cf0987f30458c5ffb2dd7163b91dc613c9062e27f38a043"
         }
     },
     "homepage": "https://github.com/EndersonPro/reins",
