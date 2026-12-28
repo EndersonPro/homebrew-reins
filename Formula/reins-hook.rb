@@ -5,12 +5,12 @@
 class ReinsHook < Formula
   desc "Pairs a phone with this Mac over SSH and serves the Reins loopback gateway"
   homepage "https://github.com/EndersonPro/reins"
-  version "0.23.1"
+  version "0.24.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/EndersonPro/homebrew-reins/releases/download/v0.23.1/reins-hook_Darwin_x86_64.tar.gz"
-      sha256 "c6303a56025503e31f7d7115d2ad9f7a9ca20221db79519b2c179b33a79198e4"
+      url "https://github.com/EndersonPro/homebrew-reins/releases/download/v0.24.0/reins-hook_Darwin_x86_64.tar.gz"
+      sha256 "54683a6517c3ee53f4d82a3df27ddb9f9f76763c4e60258b6a5973573d21385c"
 
       define_method(:install) do
         bin.install "reins-hook"
@@ -18,8 +18,8 @@ class ReinsHook < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/EndersonPro/homebrew-reins/releases/download/v0.23.1/reins-hook_Darwin_arm64.tar.gz"
-      sha256 "6e2dc3b8dd81fa4baebe85746f6e1861de63c0b5ef05ab9a81f43d26aebf8353"
+      url "https://github.com/EndersonPro/homebrew-reins/releases/download/v0.24.0/reins-hook_Darwin_arm64.tar.gz"
+      sha256 "28c75c26f6e51b31e1278380591aea7d251458f93eac8ab05f287f7eac6d0344"
 
       define_method(:install) do
         bin.install "reins-hook"
@@ -30,16 +30,16 @@ class ReinsHook < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/EndersonPro/homebrew-reins/releases/download/v0.23.1/reins-hook_Linux_x86_64.tar.gz"
-      sha256 "986f5e627f90ac0f8275050e781f1e0a9a946f84cb082603311e5081428d69aa"
+      url "https://github.com/EndersonPro/homebrew-reins/releases/download/v0.24.0/reins-hook_Linux_x86_64.tar.gz"
+      sha256 "b0e8ec17aa5e67b0b04d6d04ae166b1ebce05c94084186c93e778f0aa88704a6"
       define_method(:install) do
         bin.install "reins-hook"
         prefix.install "THIRD_PARTY_NOTICES.md"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/EndersonPro/homebrew-reins/releases/download/v0.23.1/reins-hook_Linux_arm64.tar.gz"
-      sha256 "08d2af405952e3734d787dca1f4eb766eda121e38d0dc8c7020bc6b4051fc7a2"
+      url "https://github.com/EndersonPro/homebrew-reins/releases/download/v0.24.0/reins-hook_Linux_arm64.tar.gz"
+      sha256 "b8cba9214c60a3bf99c362c12524994f7aa40270da14cf7d8de9d565638cb6cc"
       define_method(:install) do
         bin.install "reins-hook"
         prefix.install "THIRD_PARTY_NOTICES.md"
